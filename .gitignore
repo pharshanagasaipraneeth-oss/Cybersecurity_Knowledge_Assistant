@@ -1,9 +1,0 @@
-.env
-.env.*
-!.env.example
-
-venv/
-cybersecurity_env/
-.venv/
-__pycache__/
-*.pyc
