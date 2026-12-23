@@ -43,7 +43,7 @@ def get_groq_api_key():
 # 2. ChromaDB folder path
 # ==========================================
 
-DB_PATH = os.path.join(BASE_DIR, "cybersecurity_chroma_db")
+DB_PATH = os.path.join(BASE_DIR, ".cybersecurity_chroma_db")
 DB_FILE = os.path.join(DB_PATH, "chroma.sqlite3")
 
 if not os.path.isdir(DB_PATH):
